@@ -1,0 +1,96 @@
+    <!DOCTYPE html>
+    <html lang="ko">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>시장통 메인</title>
+    <link rel="stylesheet" href="mainpagereset.css" />
+    <link rel="stylesheet" href="mainpage2.css" />
+    </head>
+    <body>
+    <main class="stage">
+        <section class="screen">
+        <div class="scroll-area">
+            <header class="hero">
+            <h1 class="app-title">시장통!</h1>
+            <p class="app-sub">성남시전통시장</p>
+            <button class="ask" type="button">
+                <img src="../img/Group9.svg" alt="" class="ask-icon" />
+                <span>무엇을 물어볼까요?</span>
+            </button>
+            </header>
+            <section class="section">
+            <div class="section-head">
+                <h2>성남시 시장통 구경 GO!</h2>
+                <nav class="tabs">
+                <button class="tab" type="button" onclick="location.href='../#'">
+                    전통시장
+                    <img src="../img/Group4(1).svg" alt="" class="tab-underline">
+                </button>
+                <button class="tab active" type="button" onclick="location.href='mainpage2.html'">
+                    재래시장
+                    <img src="../img/Group4.svg" alt="" class="tab-underline">
+                </button>
+                </nav>
+            </div>
+            <div class="carousel">
+                <div class="track">
+                <article class="card-lg" data-link="../chatpage/chatpage.html">
+                    <img src="../img/은행골목시장.jpg" alt="" />
+                    <div class="overlay"><br /></div>
+                </article>
+                <article class="card-lg" data-link="../chatpage/chatpage.html">
+                    <img src="../img/남한산성시장.jpg" alt="" />
+                    <div class="overlay">중앙시장<br />성남중앙지하상가</div>
+                </article>
+                <article class="card-lg" data-link="../chatpage/chatpage.html">
+                    <img src="../img/하대원시장.jpg" alt="" />
+                    <div class="overlay">모란꽃시장<br />주말장터</div>
+                </article>
+                </div>
+                <div class="carousel-dots" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="52" height="8" viewBox="0 0 52 8" fill="none">
+                    <circle cx="14.5605" cy="4" r="3" fill="#716F79" />
+                    <circle cx="25.5605" cy="4" r="3" fill="#716F79" />
+                    <circle cx="36.5605" cy="4" r="3" fill="#E8E4EB" />
+                    <path d="M51.1211 3.85352L47.2676 7.70703L46.5605 7L49.707 3.85352L46.5605 0.707031L47.2676 0L51.1211 3.85352Z" fill="#7B7B7B" />
+                    <path d="M0 3.85352L3.85352 7.70703L4.56055 7L1.41406 3.85352L4.56055 0.707031L3.85352 0L0 3.85352Z" fill="#7B7B7B" />
+                </svg>
+                </div>
+            </div>
+            </section>
+            <section class="section">
+            <div class="section-head2">
+                <div class="title-row">
+                <h2>인기가게 TOP10</h2>
+                <a class="more" href="../NewIssue/newIssue.html">더보기 ›</a>
+                </div>
+            </div>
+            <ul class="benefits" data-link="../chatpage/chatpage.html">
+                <li class="benefit">
+                <img src="Rectangle7.png" alt="" />
+                <div class="b-text">
+                    <strong></strong> <br />
+                    <span class="sub"> <b></b></span>
+                </div>
+                </li>
+                <li class="benefit">
+                <img src="Rectangle8.png" alt="" />
+                <div class="b-text">
+                    <strong></strong> <br />
+                    <span class="sub"><b></b></span>
+                </div>
+                </li>
+            </ul>
+            </section>
+        </div>
+        <div class="bottom-bar">
+            <button class="speech-bubble" type="button">
+            <img src="../img/Group9.svg" alt="음성" class="mic-icon" />
+            </button>
+        </div>
+        </section>
+    </main>
+    <script src="mainpage2.js"></script>
+    </body>
+    </html>

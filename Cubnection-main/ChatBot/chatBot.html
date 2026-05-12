@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="chatBot.css">
+</head>
+
+<body>
+    <div class="main">
+        <header>
+            <button onclick="location.href='../../#'"><img src="../img/backBtn.svg"></button>
+            <p>챗봇</p>
+        </header>
+
+
+        <section>
+            <article id="helloP">
+                <img src="../img/chatBot.svg">
+                <h1>안녕하세요.</h1>
+                <h1>무엇을 알려드릴까요?</h1>
+                <p>궁금한 내용을 선택하거나, 직접 입력해주세요.</p>
+            </article>
+
+            <article id="bestQ">
+                <p>추천질문</p>
+                <button>모란시장에 뭐 뭐 있어?</button>
+                <button>모란시장 카테고리 추천해줘</button>
+                <button>모란시장 칼국수 맛집 추천</button>
+                <button>모란시장 TOP 5 가게 알려줘</button>
+                <button>분식집 영업시간 알려줘</button>
+            </article>
+
+            <article id="chatP" class="none">
+
+
+
+            </article>
+        </section>
+
+
+        <footer>
+            <!-- <textarea></textarea>
+            <div class="textDiv"></div> -->
+            <input id="inputQ" placeholder="텍스트를 입력해주세요.">
+        </footer>
+    </div>
+    <script src="chatBot.js"></script>
+</body>
+
+</html>
